@@ -11,6 +11,10 @@ from .utils import fetch_capabilities
 
 console = Console()
 
+# Separator hoisted out of f-string expressions: a backslash inside an
+# f-string expression is a SyntaxError before Python 3.12 (PEP 701).
+SEP = " · "
+
 
 def _tool_signature(tool):
     props = tool.get("inputSchema", {}).get("properties", {})
@@ -173,7 +177,7 @@ def run_diff(server_a: str, server_b: str):
 
     console.print(
         Panel(
-            f"Tools: {' \u00b7 '.join(parts)}",
+            f"Tools: {SEP.join(parts)}",
             title="Summary",
             border_style="blue",
         )
