@@ -8,6 +8,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Pavankumardhruv/mcptools/actions/workflows/ci.yml"><img src="https://github.com/Pavankumardhruv/mcptools/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/Pavankumardhruv/mcptools/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Pavankumardhruv/mcptools?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/python-3.10%2B-blue?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/protocol-MCP-purple?style=flat-square" alt="MCP">

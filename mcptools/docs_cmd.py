@@ -9,6 +9,10 @@ from .utils import fetch_capabilities
 
 console = Console()
 
+# Separator hoisted out of f-string expressions: a backslash inside an
+# f-string expression is a SyntaxError before Python 3.12 (PEP 701).
+SEP = " · "
+
 
 def _generate_markdown(result):
     info = result["server_info"]
@@ -28,7 +32,7 @@ def _generate_markdown(result):
     if prompts:
         summary_parts.append(f"{len(prompts)} prompts")
     if summary_parts:
-        lines.append(f"> {' \u00b7 '.join(summary_parts)}\n")
+        lines.append(f"> {SEP.join(summary_parts)}\n")
 
     if tools:
         lines.append("## Tools\n")
